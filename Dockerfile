@@ -1,7 +1,7 @@
 # Base images are pinned by digest, not only by tag: Railway rebuilds this file rather than deploying
 # the image CI scanned, and a tag can move between the scan and that build. Dependabot's docker
 # ecosystem proposes digest bumps, and each bump goes through the scan like any other change.
-FROM mcr.microsoft.com/dotnet/sdk:10.0.402@sha256:747cbade5bfd918a175ac32f8f1d931edec2c7d0d5397a3de72eaef1ac1f66d2 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0.101@sha256:6a14ece77c00a311b43289dd63ba7ae5aec70242374648fb9c32e629a1434f7d AS build
 WORKDIR /src
 
 COPY . .
